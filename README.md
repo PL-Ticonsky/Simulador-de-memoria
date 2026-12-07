@@ -1,5 +1,7 @@
 # MemLab · Simulador de memoria
 
+**Español** · [English](README.en.md) · [简体中文](README.zh-Hans.md)
+
 Explora cómo un sistema operativo reparte **16 MiB de memoria**. Carga programas, observa dónde se ubican y libera instancias para ver cómo aparecen huecos. La interfaz toma como referencia las consolas clásicas de Windows y pone el mapa físico en primer plano.
 
 ![HTML](https://img.shields.io/badge/HTML-Interfaz-333333)
